@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>DQ Watchdog weekly digest</title>
+<style>
+ body{font-family:Arial,Helvetica,sans-serif;color:#191919;max-width:980px;margin:24px auto;padding:0 16px;font-size:14px}
+ .hdr{border:1px solid #e7e7e7;border-radius:8px;padding:12px 16px;background:#fafafa;margin-bottom:16px;font-size:13px;color:#666}
+ table{border-collapse:collapse;width:100%;font-size:12.5px;margin:8px 0 20px}
+ th{background:#257de0;color:#fff;text-align:left;padding:7px} td{padding:7px;border-bottom:1px solid #e7e7e7;vertical-align:top}
+ .big{font-size:26px;font-weight:bold} .note{color:#666;font-size:12px}
+</style></head><body>
+<div class="hdr"><b>From:</b> Data Quality Watchdog &lt;alerts@example.com&gt;<br>
+<b>To:</b> analytics-team@example.com<br><b>Sent:</b> Mon Oct 12, 2026, 9:00 AM<br>
+<b>Subject:</b> DQ Watchdog weekly digest: 2 failure(s)</div>
+<p>Hi team, here is last week's data quality summary (Oct 05 to Oct 11).</p>
+<p><span class="big">259</span> checks run &nbsp;·&nbsp; <span class="big" style="color:#dc3c3d">2</span> failed
+&nbsp;·&nbsp; <span class="big">6</span> tables watched</p>
+<h3>What failed and what to do</h3>
+<table><tr><th>Day</th><th>Check</th><th>Table</th><th>Value</th><th>Threshold</th><th>Details</th><th>What it likely means</th></tr>
+<tr><td>Oct 06</td><td>Parts add up</td><td><code>reporting.applications</code></td><td style='text-align:right'>18,829</td><td>= 18,844 (sum of parts)</td><td>raw.applications_degree + raw.applications_course</td><td>The combined table does not equal the sum of its source tables. It was probably rebuilt before every source finished loading; re-run the rebuild.</td></tr><tr><td>Oct 10</td><td>Dates make sense</td><td><code>raw.events</code></td><td style='text-align:right'>20</td><td>No new dates out of range</td><td>Fields: registered_at, event_date</td><td>New dates fall outside a sensible range (for example typos like year 2099). Find and correct the rows at the source.</td></tr></table>
+<h3>Health by table</h3>
+<table style="width:auto"><tr><th>Table</th><th>Last 7 days</th></tr><tr><td><code>analytics.contact_summary</code></td><td style='color:#0aac23;font-weight:bold'>All passed</td></tr><tr><td><code>raw.applications_course</code></td><td style='color:#0aac23;font-weight:bold'>All passed</td></tr><tr><td><code>raw.applications_degree</code></td><td style='color:#0aac23;font-weight:bold'>All passed</td></tr><tr><td><code>raw.events</code></td><td style='color:#dc3c3d;font-weight:bold'>FAIL x1</td></tr><tr><td><code>raw.inquiries</code></td><td style='color:#0aac23;font-weight:bold'>All passed</td></tr><tr><td><code>reporting.applications</code></td><td style='color:#dc3c3d;font-weight:bold'>FAIL x1</td></tr></table>
+<p>Full history: <a href="#">Looker Studio data quality dashboard</a></p>
+<p class="note">Synthetic data generated for this demo. In production the "What it likely means" column is written
+by Gemini (BigQuery AI.GENERATE) from the check result; here it uses fixed templates.</p>
+</body></html>

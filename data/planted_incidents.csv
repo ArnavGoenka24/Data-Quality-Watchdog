@@ -1,0 +1,10 @@
+day,date,incident,table
+8,2026-09-09,Inquiry load skipped two nights,raw.inquiries
+14,2026-09-15,Event registration load stalled for three nights,raw.events
+20,2026-09-21,Partial reload dropped about 4% of inquiries,raw.inquiries
+26,2026-09-27,A batch of event registrations loaded twice,raw.events
+29,2026-09-30,Joined table broke: contacts lost their links for a day,analytics.contact_summary
+31,2026-10-02,New program name not on the approved list (approved two days later),reporting.applications
+35,2026-10-06,Combined applications table built before the course load finished,reporting.applications
+39,2026-10-10,Event dates typed as year 2099,raw.events
+42,2026-10-13,Event tagging stopped for recent events,raw.events

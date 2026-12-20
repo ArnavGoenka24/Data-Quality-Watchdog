@@ -1,0 +1,101 @@
+application_id,contact_id,portal,program,started_at,submitted_at,decided_at,decision,start_term
+AS02BR6E,CCIE34C8,Course,Data Visualization,2026-08-22,,,Pending,
+A6BI3PG6,C94R6NGP,Course,Intro to Python,2026-03-11,2026-04-18,2026-06-11,Accepted,Spring 2027
+A9SJRQSE,CTTWG1W1,Course,Data Visualization,2026-08-05,2026-08-13,,Pending,
+AZJ69O6L,C3THDPRW,Course,UX Design,2025-11-08,2025-11-10,2025-11-29,Accepted,Spring 2026
+AOON8Y3R,CX7KDRLU,Course,SQL Fundamentals,2026-06-09,2026-06-30,2026-07-11,Accepted,Spring 2026
+AED92RXT,CWJNG0LQ,Course,Project Management Essentials,2026-01-21,2026-02-19,2026-03-10,Accepted,Fall 2027
+A4IHJFRZ,C6I4DPY2,Course,Project Management Essentials,2025-09-27,2025-11-08,2025-12-18,Accepted,Fall 2027
+AI26U365,C0EZHUJ5,Course,Intro to Python,2025-05-02,2025-05-17,2025-07-11,Declined,
+AOCWWO68,CVT6PN2A,Course,Data Visualization,2026-08-16,,,Pending,
+AAOAXAP6,CTO345N5,Course,SQL Fundamentals,2026-04-13,2026-05-14,2026-06-03,Declined,
+AZ46M31X,C2G3YR9E,Course,Project Management Essentials,2026-06-25,2026-07-10,2026-08-18,Declined,
+AFWV8SS4,CPMPRSUR,Course,UX Design,2025-10-14,2025-11-17,2025-12-02,Declined,
+AQ5RX5IF,CAJCLJSH,Course,UX Design,2026-08-23,,,Pending,
+ALAY0KYC,CRQ92056,Course,Intro to Python,2026-08-24,,,Pending,
+ASYHQHS5,CP0N9JVM,Course,Machine Learning Basics,2025-08-29,2025-10-12,2025-11-12,Accepted,Fall 2027
+AMM3894A,C4D5JK8C,Course,SQL Fundamentals,2026-04-22,2026-05-08,2026-06-17,Accepted,Spring 2026
+A8J0SFHE,CASHK4JH,Course,Intro to Python,2026-05-25,2026-07-08,,Pending,
+AYSJWDV0,CSSCFB9X,Course,Data Visualization,2026-07-15,2026-07-31,2026-08-18,Accepted,Fall 2026
+AORA4USY,CTEP3I21,Course,SQL Fundamentals,2026-03-19,2026-04-30,2026-05-31,Accepted,Fall 2026
+AGVTQSHY,CZ0BH5LV,Course,Project Management Essentials,2026-08-24,2026-08-26,,Pending,
+APC6YQ2O,CXK6T8PL,Course,Data Visualization,2026-08-01,2026-08-29,,Pending,
+AO69AZ42,CT1JH661,Course,Machine Learning Basics,2026-06-26,2026-07-07,2026-08-27,Accepted,Fall 2027
+AQFTP41I,CCSL54S0,Course,Data Visualization,2026-08-22,,,Pending,
+AB8QO9Z5,CRM631WA,Course,UX Design,2025-06-27,,,Pending,
+A0GGQEQ9,C0OQ9A05,Course,Machine Learning Basics,2025-12-25,2025-12-26,2026-02-04,Declined,
+AL7PYD1H,C6Q1XS1E,Course,SQL Fundamentals,2025-08-25,2025-09-29,2025-11-20,Accepted,Spring 2026
+A4TAWD7J,CK8KU7GR,Course,Machine Learning Basics,2025-07-15,2025-08-13,2025-08-25,Waitlisted,
+A3O2TPQD,CNPX8JYE,Course,UX Design,2026-06-30,,,Pending,
+AEKS1PWS,CNDSHWTC,Course,SQL Fundamentals,2026-06-12,2026-07-14,2026-08-05,Accepted,Spring 2027
+AKLD4YGJ,CATSRJMR,Course,Intro to Python,2025-05-19,,,Pending,
+AFITY732,CANQ2FTY,Course,Intro to Python,2025-12-09,,,Pending,
+A4AYHT6Z,CX44V7RT,Course,UX Design,2026-08-27,,,Pending,
+A2ZDF92C,CIFQCFG5,Course,SQL Fundamentals,2026-04-30,2026-06-08,2026-06-29,Declined,
+AGN3CWZR,CHQG9KY1,Course,Intro to Python,2025-12-15,,,Pending,
+AJXXY9K5,C21VNAFV,Course,UX Design,2025-10-24,2025-12-06,2026-01-22,Accepted,Spring 2026
+A2NRCSK6,CNHJS8ON,Course,Machine Learning Basics,2026-01-01,,,Pending,
+A7Z5O93P,CQKFXYL8,Course,Intro to Python,2026-08-16,,,Pending,
+AIAR7P4M,CZOXEQGU,Course,UX Design,2026-06-18,2026-07-04,2026-08-24,Declined,
+AD4IOXCH,C3X0PVAV,Course,Intro to Python,2026-08-05,,,Pending,
+AHBSP579,CI85MX46,Course,Machine Learning Basics,2025-01-28,2025-02-19,2025-04-05,Declined,
+A22EKCDF,C5YQK2S2,Course,Project Management Essentials,2026-04-08,,,Pending,
+A134BVN5,C6TTZPUS,Course,Machine Learning Basics,2026-01-29,2026-03-11,2026-03-28,Declined,
+A7AVJDD7,CO07SBHK,Course,Data Visualization,2025-10-23,2025-11-24,2026-01-01,Accepted,Fall 2026
+AWK2RMH1,CO75OEIE,Course,Machine Learning Basics,2026-08-19,,,Pending,
+A4MT6N37,CZTK1OSA,Course,SQL Fundamentals,2026-02-22,2026-03-04,2026-04-01,Accepted,Spring 2026
+AEFY423H,CML5ROB5,Course,SQL Fundamentals,2025-11-26,2026-01-07,2026-01-15,Waitlisted,
+AZ1SCGDE,C0ZHZAZ8,Course,Project Management Essentials,2026-08-26,,,Pending,
+AY88TS3Q,CUXOVXS8,Course,UX Design,2026-01-12,,,Pending,
+A0RW1ICU,C2G7MJPZ,Course,Project Management Essentials,2025-08-02,2025-08-28,2025-10-03,Declined,
+AO528F7O,CEH6E2GQ,Course,Intro to Python,2026-06-23,2026-07-20,,Pending,
+A9922O45,C1YJ9GB3,Course,Machine Learning Basics,2026-03-24,,,Pending,
+AIDHQG9J,CCF5O8UV,Course,UX Design,2026-01-09,,,Pending,
+A9I00EVV,CHHI6KWS,Course,UX Design,2026-07-29,2026-08-11,2026-08-18,Declined,
+ABQS6EZU,CYQBY01M,Course,Project Management Essentials,2026-05-23,,,Pending,
+AAHO4PO5,CQ7FWTLU,Course,Project Management Essentials,2025-05-26,2025-06-15,2025-07-10,Accepted,Fall 2026
+A7XFSTN5,C0HPI66U,Course,Project Management Essentials,2025-07-28,2025-08-01,2025-08-09,Declined,
+AJ8HM86J,CJIHFD7B,Course,Project Management Essentials,2026-03-15,2026-03-29,2026-05-07,Declined,
+AKWZH7FE,CR9AH18E,Course,Machine Learning Basics,2026-07-17,,,Pending,
+A2VC24V4,CC5Y251E,Course,UX Design,2026-08-05,,,Pending,
+APQOIO1L,C2FYO7EY,Course,SQL Fundamentals,2025-01-20,2025-02-24,2025-04-02,Declined,
+A3M2IMTW,CNPZB1OU,Course,UX Design,2026-04-08,2026-04-22,2026-05-11,Accepted,Fall 2026
+A8UGVVE5,CDDIMS4Q,Course,UX Design,2026-04-26,,,Pending,
+AWFGY7YD,C0ADNLGH,Course,Intro to Python,2026-09-01,,,Pending,
+A2AWTNRZ,C44H2UPA,Course,Project Management Essentials,2026-01-30,2026-02-10,2026-03-15,Accepted,Spring 2027
+ARWJMLYF,C2I8JGVA,Course,Intro to Python,2026-04-01,,,Pending,
+AQOVCC4T,CWL0UMHW,Course,Project Management Essentials,2025-04-28,2025-06-08,2025-06-28,Waitlisted,
+AFKOH6CT,CMV7MIHZ,Course,Machine Learning Basics,2026-01-09,2026-02-19,2026-03-12,Declined,
+AP9LG08J,CPJXLCJL,Course,SQL Fundamentals,2026-02-23,2026-03-22,2026-04-01,Declined,
+AFSI1DUI,C2OCPY83,Course,Intro to Python,2026-02-12,2026-03-22,2026-05-12,Waitlisted,
+AK291QPR,C8ZI9011,Course,SQL Fundamentals,2025-07-03,,,Pending,
+AWDPZ1GT,CYNKPR5V,Course,Data Visualization,2026-06-06,2026-06-19,2026-08-05,Accepted,Spring 2027
+AL8C9W5R,CTYZF3FT,Course,Machine Learning Basics,2026-01-13,2026-01-15,2026-01-29,Declined,
+AD3MSHSS,CVZYULW6,Course,Machine Learning Basics,2026-02-05,2026-02-16,2026-03-19,Accepted,Spring 2026
+AYPZBY09,CLUI72F2,Course,SQL Fundamentals,2025-06-11,,,Pending,
+ATGRET8V,CX8U7W0R,Course,Machine Learning Basics,2025-05-05,2025-05-10,2025-05-17,Accepted,Spring 2026
+AP396P4T,CDUG4XL5,Course,SQL Fundamentals,2026-03-08,,,Pending,
+A0BKJSBN,CJWPO4OY,Course,Data Visualization,2025-05-20,2025-06-10,2025-06-19,Declined,
+AV6V2JDM,CGZXPWOE,Course,Project Management Essentials,2026-03-03,2026-03-14,2026-04-18,Declined,
+A9Z7DBEU,CMZXCUNP,Course,UX Design,2026-02-02,2026-03-05,2026-03-16,Accepted,Fall 2026
+AG08QP77,CCX7V7IS,Course,Data Visualization,2026-07-22,2026-08-09,,Pending,
+ACFDN858,CSDE3PKJ,Course,Machine Learning Basics,2026-06-23,,,Pending,
+AF62QTBK,CONNYX9G,Course,Data Visualization,2025-05-04,2025-05-19,2025-06-21,Accepted,Spring 2027
+AIEK4HXR,C6R8RKTB,Course,UX Design,2026-05-27,2026-06-04,2026-06-19,Accepted,Fall 2027
+AVIPVBTP,CGUZY7O0,Course,UX Design,2026-06-02,,,Pending,
+A2DK3TGN,CWFGI9GZ,Course,SQL Fundamentals,2025-10-09,2025-10-23,2025-11-12,Declined,
+AFXTD558,CN6YB11C,Course,SQL Fundamentals,2026-05-15,,,Pending,
+AQAY37LX,COOEN7C0,Course,Intro to Python,2025-11-04,,,Pending,
+A8IYF5F2,COGEG77Q,Course,Intro to Python,2026-06-23,2026-07-04,2026-08-05,Declined,
+AKLP78P8,C7XAPX31,Course,Machine Learning Basics,2026-04-16,2026-05-29,2026-06-29,Accepted,Spring 2027
+AN7QAN21,C1BBDPDK,Course,SQL Fundamentals,2025-12-17,2025-12-26,2026-02-09,Declined,
+ADI3WQPD,CCWYPY9O,Course,UX Design,2026-08-09,2026-08-21,,Pending,
+A29ZSGHN,CP85321T,Course,Project Management Essentials,2026-05-07,2026-06-03,2026-06-24,Declined,
+ABK2U4FN,CLZDR8OB,Course,Intro to Python,2026-06-24,,,Pending,
+AU8KSIXW,CPWR2M65,Course,SQL Fundamentals,2025-12-31,2026-01-24,2026-03-13,Declined,
+AB44GKWG,CBTST81G,Course,Machine Learning Basics,2026-06-04,2026-06-11,2026-06-28,Accepted,Spring 2026
+AW0051GU,CW32N197,Course,UX Design,2026-06-07,2026-06-29,2026-07-12,Declined,
+AH27QMVA,C558E2QY,Course,Intro to Python,2026-05-27,2026-07-07,2026-08-14,Accepted,Spring 2026
+AA3B5512,CRG6QX38,Course,Intro to Python,2026-03-28,2026-04-09,2026-04-24,Accepted,Fall 2026
+A4XX3VG7,C4LALTK4,Course,Intro to Python,2025-04-21,2025-05-14,2025-06-27,Declined,
+AZFR65T0,CUJU7MZP,Course,Project Management Essentials,2025-10-17,2025-11-09,2025-12-23,Waitlisted,

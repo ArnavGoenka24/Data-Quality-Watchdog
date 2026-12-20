@@ -1,0 +1,92 @@
+# =====================================================================
+# Data Quality Watchdog configuration
+#
+# One entry per table you want to monitor. Pick checks by what the table
+# is for (see "layer"). The same file drives both the local demo and the
+# generated warehouse SQL (sql/bigquery/dq_daily.sql).
+#
+# Layers, in pipeline order:
+#   raw        source tables: data as it arrives from each system every night
+#   reporting  combined tables: several source tables merged into one
+#   analytics  joined tables: one row per person, what dashboards read
+# =====================================================================
+
+project: your-project          # warehouse project (BigQuery) or database
+results_table: data_quality.dq_results
+allowed_values_table: data_quality.dq_allowed_values
+
+defaults:
+  freshness_hours: 23          # fail if a table hasn't refreshed in this many hours
+  volume_spike_factor: 3       # fail if today's change is over 3x the recent average change
+  volume_flat_runs: 3          # fail if the row count hasn't moved for this many runs
+  shrink_tolerance_pct: 1      # fail if the table lost more than 1% of rows since the last run
+  max_blank_pct: 5             # fail if more than 5% of a required field is blank
+  earliest_date: "2019-01-01"  # dates before this are treated as errors
+  drift_factor: 2              # fail if an "unclassified" share doubles vs its 7-run average
+  coverage_drop_pct: 20        # fail if a join's match rate falls more than 20% vs the last run
+
+tables:
+
+  # ---------- raw: loaded nightly from source systems ----------
+  raw.inquiries:
+    layer: raw
+    source: Inquiry forms (website)
+    checks:
+      freshness: {}
+      volume: {}
+      duplicates: {key: [inquiry_id]}
+      completeness: {fields: [contact_id, created_at, source]}
+      date_range: {past: [created_at]}
+      allowed_values: {fields: [source, channel]}
+
+  raw.events:
+    layer: raw
+    source: Events platform
+    checks:
+      freshness: {}
+      volume: {}
+      duplicates: {key: [contact_id, event_name, event_date, event_time]}   # same person, same session
+      completeness: {fields: [contact_id, event_name, event_date]}
+      date_range: {past: [registered_at], future_days: {event_date: 365}}
+      allowed_values: {fields: [event_type]}
+      category_drift: {field: event_type, distinct_on: [event_name, event_date], date_field: event_date, window_days: 365}
+
+  raw.applications_degree:
+    layer: raw
+    source: Application portal (degree programs)
+    checks:
+      freshness: {}
+      volume: {}
+      duplicates: {key: [application_id]}
+      completeness: {fields: [contact_id, program, started_at]}
+
+  raw.applications_course:
+    layer: raw
+    source: Application portal (short courses)
+    checks:
+      freshness: {}
+      volume: {}
+      duplicates: {key: [application_id]}
+      completeness: {fields: [contact_id, program, started_at]}
+
+  # ---------- reporting: combined / cleaned ----------
+  reporting.applications:
+    layer: reporting
+    built_from: [raw.applications_degree, raw.applications_course]
+    checks:
+      freshness: {}
+      volume: {}
+      reconciliation: {parts: [raw.applications_degree, raw.applications_course]}   # rows must add up
+      date_range: {past: [started_at, submitted_at, decided_at]}
+      date_order: {sequence: [started_at, submitted_at, decided_at]}
+      funnel_order: {requires: submitted_at, then: [decision, start_term], empty_decision: "Pending"}
+      allowed_values: {fields: [program]}
+
+  # ---------- analytics: what dashboards and models read ----------
+  analytics.contact_summary:
+    layer: analytics
+    built_from: [reporting.applications, raw.inquiries, raw.events]
+    checks:
+      freshness: {}
+      volume: {}
+      join_coverage: {linked_if_any: [inquiries, events]}   # share of contacts with at least one link
